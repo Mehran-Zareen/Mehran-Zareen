@@ -1,6 +1,4 @@
-## Hi there 👋
-
-<!-# Hi, I'm Mehran 👋
+# Hi, I'm Mehran 👋
 
 I'm a Computer Engineering student interested in Artificial Intelligence, Machine Learning, and Data Science.
 
@@ -20,8 +18,7 @@ I'm currently building my foundations in programming, data analysis, and machine
 
 ### 🛠️ Tools & Technologies
 - Python
-- Git
-- GitHub
+- Git & GitHub
 - Jupyter Notebook
 - VS Code
 
@@ -30,6 +27,4 @@ I'm currently building my foundations in programming, data analysis, and machine
 - Python for Data Analysis
 
 ### 📫 Connect with me
-- GitHub: [Your GitHub Profile](https://github.com/YOUR_USERNAME)-
-**Mehran-Zareen/Mehran-Zareen** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
+- [GitHub Profile](https://github.com/Mehran-Zareen)
